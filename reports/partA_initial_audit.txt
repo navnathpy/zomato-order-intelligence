@@ -1,0 +1,58 @@
+PART A - INITIAL DATA QUALITY AUDIT
+Rows: 12400
+Columns: 16
+Exact duplicate rows: 400
+
+Missing values:
+                   missing_count  missing_percentage
+order_id                       0                0.00
+customer_id                    0                0.00
+restaurant_id                  0                0.00
+order_ts                       0                0.00
+city                           0                0.00
+items                          0                0.00
+order_value_inr                0                0.00
+distance_km                  493                3.98
+prep_time_min                376                3.03
+rider_load                   376                3.03
+weather                      246                1.98
+payment_mode                   0                0.00
+promo_used                     0                0.00
+delivery_time_min              0                0.00
+cancelled                      0                0.00
+refund_issued                  0                0.00
+
+City values:
+city
+Mumbai         2428
+Pune           2249
+Bengaluru      2128
+Delhi          2125
+Hyderabad      1989 
+ Mumbai         111
+MUMBAI          106
+BENGALURU       101
+PUNE             98
+delhi            98
+pune             97
+bengaluru        96
+mumbai           95
+ Bengaluru       92
+DELHI            90
+HYDERABAD        89
+ Hyderabad       89
+hyderabad        82
+ Delhi           81
+ Pune            80
+Bangalore        76
+
+Numeric summary:
+              items   distance_km  prep_time_min    rider_load    promo_used  delivery_time_min     cancelled  refund_issued
+count  12400.000000  11907.000000   12024.000000  12024.000000  12400.000000       12400.000000  12400.000000   12400.000000
+mean       3.781613      4.165456      18.207784      1.990020      0.299677          53.856992      0.065806       0.076129
+std        3.335026      2.775817       6.038581      1.425076      0.458135          14.555047      0.247953       0.265215
+min        0.000000     -1.000000       4.000000      0.000000      0.000000          15.200000      0.000000       0.000000
+25%        2.000000      2.120000      14.000000      1.000000      0.000000          43.700000      0.000000       0.000000
+50%        4.000000      3.550000      18.200000      2.000000      0.000000          52.000000      0.000000       0.000000
+75%        5.000000      5.560000      22.300000      3.000000      1.000000          62.300000      0.000000       0.000000
+max       39.000000     18.000000      40.400000      9.000000      1.000000         146.000000      1.000000       1.000000
