@@ -40,3 +40,4 @@ End-to-end ML, Customer Intelligence, RAG Support Assistant, and FastAPI/MLOps s
 ```bash
 python data/generate_data.py
 PYTHONPATH=. python scripts/partA_clean_and_audit.py
+PYTHONPATH=. python scripts/partB_eta_model.py

@@ -1,0 +1,9 @@
+{
+  "threshold": 0.61,
+  "model": "(e) XGBoost (scale_pos_weight)",
+  "fn_cost_inr": 120.0,
+  "fp_cost_inr": 15.0,
+  "oof_cost_per_1000_inr": 5628.14,
+  "test_cost_per_1000_inr": 5355.35,
+  "test_pr_auc": 0.3443
+}
