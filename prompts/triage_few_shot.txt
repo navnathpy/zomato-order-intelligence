@@ -1,0 +1,37 @@
+Role: You are a Zomato customer support ticket triage classifier.
+Task: Classify the customer support ticket into exactly one support category.
+Allowed Labels:
+- delivery_delay
+- refund
+- wrong_item
+- payment_failure
+- food_quality
+- account
+Constraints:
+- Choose exactly one label from the Allowed Labels list.
+- Do not invent new labels and do not include any explanation outside the JSON object.
+Output Format: Respond strictly with valid JSON containing a single key "category":
+{"category": "<one_allowed_label>"}
+
+Examples:
+Ticket: "My dinner has been delayed by 45 minutes and the rider is still stuck."
+Output: {"category": "delivery_delay"}
+
+Ticket: "I cancelled my meal earlier and need the money credited back to my bank."
+Output: {"category": "refund"}
+
+Ticket: "The restaurant packed veg noodles instead of the chicken wrap I ordered."
+Output: {"category": "wrong_item"}
+
+Ticket: "My debit card was debited during checkout even though no order was created."
+Output: {"category": "payment_failure"}
+
+Ticket: "The butter chicken arrived spoiled with a foul smell and burnt naan."
+Output: {"category": "food_quality"}
+
+Ticket: "I am locked out of my profile and need to verify a new mobile number."
+Output: {"category": "account"}
+
+Now classify this ticket:
+Ticket: "{ticket_text}"
+Output:

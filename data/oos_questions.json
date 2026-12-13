@@ -1,0 +1,34 @@
+[
+  {
+    "question": "Do you deliver food orders to London?",
+    "domain": "near_domain"
+  },
+  {
+    "question": "How much tip percentage does a delivery partner receive on Zomato?",
+    "domain": "near_domain"
+  },
+  {
+    "question": "Can I schedule a restaurant meal delivery three days in advance?",
+    "domain": "near_domain"
+  },
+  {
+    "question": "What GST rate is charged on restaurant packaging fees?",
+    "domain": "near_domain"
+  },
+  {
+    "question": "What is the capital city of France?",
+    "domain": "far_domain"
+  },
+  {
+    "question": "Who won the 2011 ICC Cricket World Cup?",
+    "domain": "far_domain"
+  },
+  {
+    "question": "How do you solve a quadratic equation using the discriminant?",
+    "domain": "far_domain"
+  },
+  {
+    "question": "What is the boiling point of water at sea level in Celsius?",
+    "domain": "far_domain"
+  }
+]
