@@ -840,7 +840,7 @@ All three models were evaluated across a 10-point logarithmic `alpha` grid (`1e-
 - **XGBoost with Early Stopping (`early_stopping_rounds=30` on ETA validation split only, never inside CV):**
   - Best iteration: **`{xgb_es_best_iter}`** (Validation RMSE: `{xgb_es_val_rmse:.4f}` min; 5-fold CV RMSE at `n_estimators={xgb_es_best_iter + 1}` without early stopping: `{xgb_es_cv_m:.4f}` ± `{xgb_es_cv_s:.4f}` min).
 
-### Random Forest Top-5 Feature Importance: Impurity vs. Permutation
+### Random Forest Top-5 Feature Importance: Impurity vs. Permutationrpo
 
 {df_to_markdown(rf_imp_table)}
 
