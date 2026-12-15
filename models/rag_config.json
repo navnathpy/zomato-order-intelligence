@@ -1,0 +1,8 @@
+{
+  "embed_model": "all-MiniLM-L6-v2",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "llm_backend": "deterministic_stub",
+  "best_retriever": "reranked",
+  "similarity_threshold": 0.25,
+  "refusal_text": "I don't have information about that. Please contact support."
+}

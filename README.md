@@ -46,3 +46,4 @@ PYTHONPATH=. python scripts/partB_neural_challenger.py
 PYTHONPATH=. python scripts/partC_customer_intelligence.py
 PYTHONPATH=. python scripts/partD_build_index.py
 PYTHONPATH=. python scripts/partD_support_assistant.py
+PYTHONPATH=. python scripts/partD_support_assistant.py
