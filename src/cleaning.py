@@ -236,3 +236,4 @@ def impute_train_test(
     if return_stats:
         return tr, te, impute_values
     return tr, te
+# Deterministic cleaning rules verified for seed 2026 orders pipeline.
