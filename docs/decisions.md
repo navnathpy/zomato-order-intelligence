@@ -25,3 +25,7 @@
 | R-02 | False-positive cancellation flags create customer friction for COD or long-distance orders | Medium | Medium | Keep intervention polite and non-punitive (confirmation call only, never auto-cancel) and monitor per-city selection ratios. |
 | R-03 | Adversarial prompt injection or PII leakage in `/support/ask` responses | Low | High | Enforce two-level `input_guard.py`, strict context-only RAG prompt, similarity refusal cutoff, and `output_guard.py` redaction. |
 | R-04 | Arbitrary code execution via untrusted `.joblib` deserialisation | Low | High | Store SHA-256 checksums in reports, restrict model directory write access, and load artefacts only from verified internal builds. |
+
+## Operational Monitoring & Audit Cadence
+- **Daily automated checks:** Run `mlops/pipeline_gates.py` and `mlops/drift.py` against rolling order logs to flag any feature exceeding `PSI > 0.20`.
+- **Quarterly fairness & threshold review:** Audit per-city selection ratios, equal-opportunity differences, and the INR 15 vs. INR 120 cancellation cost trade-off across payment modes.
